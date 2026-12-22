@@ -1,5 +1,7 @@
 # Complete Attendance — WhatsApp Report Generator
 
+[Goolge Sheet Preview](https://docs.google.com/spreadsheets/d/1-fhtckJZHsjvtWmcgUv1SkhnOx01Lf_mlnlEgyP-lUg/edit?usp=sharing)
+
 ## Features
 
 - **Custom Sheets Menu:** Adds `Attendance Menu > Generate Attendance` directly to the Google Sheets UI.
